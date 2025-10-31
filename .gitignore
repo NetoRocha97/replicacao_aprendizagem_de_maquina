@@ -1,0 +1,8 @@
+# Ambiente virtual
+venv/
+
+# Arquivos de cache do Python
+__pycache__/
+
+# Logs de treino do CatBoost
+catboost_info/

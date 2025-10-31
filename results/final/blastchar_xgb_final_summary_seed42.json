@@ -1,0 +1,15 @@
+{
+  "dataset": "blastchar",
+  "seed": 42,
+  "test_logloss": 41.61954811170088,
+  "test_accuracy": 0.8105039034776437,
+  "best_params": {
+    "colsample_bytree": 0.9455746297888614,
+    "eta": 0.10958243356865047,
+    "gamma": 2.86364059503943,
+    "max_depth": 4,
+    "min_child_weight": 1.719181394908386,
+    "n_estimators": 203,
+    "subsample": 0.5734813936425138
+  }
+}
